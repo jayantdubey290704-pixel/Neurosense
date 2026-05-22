@@ -1,0 +1,19 @@
+# Streamlit Cloud configuration
+# Place this at .streamlit/config.toml in your repo
+
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = false
+maxUploadSize = 50
+
+[theme]
+base = "dark"
+primaryColor = "#00ffaa"
+backgroundColor = "#090c10"
+secondaryBackgroundColor = "#0f1318"
+textColor = "#e8eef5"
+font = "monospace"
+
+[browser]
+gatherUsageStats = false
