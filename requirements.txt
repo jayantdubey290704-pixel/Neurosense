@@ -4,7 +4,7 @@
 # ══════════════════════════════════════════════════════════════
 
 # ── Deep Learning ─────────────────────────────────────────────
-tensorflow>=2.13.0,<2.16.0
+tensorflow>=2.16.1
 # tensorflow-gpu>=2.13.0   # Uncomment for NVIDIA GPU support
 
 # ── Computer Vision & Face Detection ─────────────────────────
